@@ -1,0 +1,11 @@
+<mvc:View controllerName="sap.btp.sapui5.controller.App"
+          xmlns="sap.m"
+          xmlns:mvc="sap.ui.core.mvc">
+          <Button id="HelloW" text="{i18n>showHelloButtonText}" press=".onShowHello"></Button>
+          <Input id="HelloInput" value="{/recipient/name}"
+                    description="Aqui va el valor del recipient name: {/recipient/name}"
+                    valueLiveUpdate="true"
+                    width="60%"
+                    >
+          </Input>
+</mvc:View>
